@@ -18,6 +18,7 @@ num_contributors (Integer)
 num_downloads_recently (Integer) - Download count for last 30 days
 num_stars (Integer)
 score (Decimal)
+```
 
 ## Retrieve a list of vue plugins [GET /vue_plugins/]
 
