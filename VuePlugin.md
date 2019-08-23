@@ -7,8 +7,8 @@ description (String)
 npm_package_name (String)
 repo_url (String)
 repo_readme (String) - Readme in markdown
-repo_license_name (String)
-repo_num_open_issues (Integer)
+repo_license_name (String) - Name of the license code is published under (if available)
+repo_num_open_issues (Integer) - Number of open issues
 tags (String[])
 has_demo (Boolean)
 has_meaningful_tests (Boolean)
