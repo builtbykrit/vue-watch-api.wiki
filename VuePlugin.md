@@ -17,7 +17,7 @@ has_api_documented (Boolean)
 has_ci (Boolean)
 last_release_date (DateTime)
 last_release_tag_name (String)
-num_commits_recently (Integer) - Commit count for last 3 months
+num_commits_recently (Integer) - Commit count for last 30 days
 num_contributors (Integer)
 num_downloads_recently (Integer) - Download count for last 30 days
 num_stars (Integer)
