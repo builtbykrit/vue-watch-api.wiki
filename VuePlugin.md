@@ -20,6 +20,7 @@ last_release_tag_name (String)
 num_commits_recently (Integer) - Commit count for last 30 days
 num_contributors (Integer)
 num_downloads_recently (Integer) - Download count for last 30 days
+downloads_per_day_recently (Array) - Array of counts of downloads each day in the last 30 days
 num_stars (Integer)
 score (Decimal)
 ```
