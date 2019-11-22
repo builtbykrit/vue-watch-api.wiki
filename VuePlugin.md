@@ -30,6 +30,7 @@ score (Decimal)
 ### URL Parameters
 - `search`: Filters by the name and description
 - `page`: The page to retrieve for pagination
+- `tags`: Comma separated list of tags to filter on
 
 ### Request
 Headers:
